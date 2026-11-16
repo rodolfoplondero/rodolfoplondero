@@ -108,21 +108,21 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 
 | Language | Share |
 | --- | ---: |
-| Python | 38.6% |
-| Jupyter Notebook | 17.1% |
-| HTML | 9.7% |
-| JavaScript | 9.7% |
-| C# | 6.2% |
-| Dart | 6.1% |
-| TypeScript | 5.8% |
-| Kotlin | 3.7% |
-| CSS | 2.3% |
-| C | 0.2% |
+| Python | 36.4% |
+| Jupyter Notebook | 16.1% |
+| JavaScript | 11.5% |
+| HTML | 9.2% |
+| TypeScript | 7.3% |
+| C# | 7.3% |
+| Dart | 5.7% |
+| Kotlin | 3.5% |
+| CSS | 2.2% |
+| PowerShell | 0.3% |
+| C | 0.1% |
 | Swift | 0.1% |
 | Rich Text Format | 0.1% |
 | MATLAB | 0.1% |
 | Makefile | 0.1% |
-| PowerShell | 0.0% |
 | Batchfile | 0.0% |
 | Objective-C | 0.0% |
 | C++ | 0.0% |
