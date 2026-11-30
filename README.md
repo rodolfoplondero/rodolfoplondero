@@ -110,16 +110,16 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 | --- | ---: |
 | Python | 36.4% |
 | Jupyter Notebook | 16.1% |
-| JavaScript | 11.5% |
+| JavaScript | 12.6% |
 | HTML | 9.2% |
 | TypeScript | 7.3% |
-| C# | 7.3% |
+| C# | 6.4% |
 | Dart | 5.7% |
 | Kotlin | 3.5% |
 | CSS | 2.2% |
-| PowerShell | 0.3% |
 | C | 0.1% |
 | Swift | 0.1% |
+| PowerShell | 0.1% |
 | Rich Text Format | 0.1% |
 | MATLAB | 0.1% |
 | Makefile | 0.1% |
