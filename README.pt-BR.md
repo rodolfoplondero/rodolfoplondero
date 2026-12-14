@@ -108,22 +108,25 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 
 | Linguagem | Participação |
 | --- | ---: |
-| Python | 36.4% |
-| Jupyter Notebook | 16.1% |
-| JavaScript | 12.6% |
-| HTML | 9.2% |
-| TypeScript | 7.3% |
-| C# | 6.4% |
-| Dart | 5.7% |
-| Kotlin | 3.5% |
-| CSS | 2.2% |
+| Python | 32.5% |
+| Jupyter Notebook | 14.4% |
+| JavaScript | 11.2% |
+| Rust | 10.1% |
+| HTML | 8.2% |
+| TypeScript | 6.6% |
+| C# | 5.7% |
+| Dart | 5.1% |
+| Kotlin | 3.1% |
+| CSS | 2.0% |
+| PowerShell | 0.3% |
 | C | 0.1% |
+| Inno Setup | 0.1% |
+| Batchfile | 0.1% |
 | Swift | 0.1% |
-| PowerShell | 0.1% |
 | Rich Text Format | 0.1% |
 | MATLAB | 0.1% |
 | Makefile | 0.1% |
-| Batchfile | 0.0% |
+| VBScript | 0.0% |
 | Objective-C | 0.0% |
 | C++ | 0.0% |
 | Java | 0.0% |
@@ -139,8 +142,8 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 | [alura-flutter-task-app](https://github.com/rodolfoplondero/alura-flutter-task-app) | 0 |
 | [alurakut](https://github.com/rodolfoplondero/alurakut) | 0 |
 | [calculo-energia-incidente](https://github.com/rodolfoplondero/calculo-energia-incidente) | 0 |
+| [cleanr](https://github.com/rodolfoplondero/cleanr) | 0 |
 | [curso-kotlin-udemy](https://github.com/rodolfoplondero/curso-kotlin-udemy) | 0 |
-| [exercicios-python](https://github.com/rodolfoplondero/exercicios-python) | 0 |
 
 <sub>Participação normalizada por repositório, então cada projeto conta igual — contagem por bytes deixaria notebooks e HTML gerado dominarem o resultado.</sub>
 
