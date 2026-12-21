@@ -108,27 +108,27 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 
 | Linguagem | Participação |
 | --- | ---: |
-| Python | 32.5% |
-| Jupyter Notebook | 14.4% |
-| JavaScript | 11.2% |
-| Rust | 10.1% |
-| HTML | 8.2% |
-| TypeScript | 6.6% |
-| C# | 5.7% |
-| Dart | 5.1% |
-| Kotlin | 3.1% |
-| CSS | 2.0% |
+| Python | 30.9% |
+| Jupyter Notebook | 13.7% |
+| JavaScript | 13.7% |
+| Rust | 9.7% |
+| HTML | 7.8% |
+| TypeScript | 6.4% |
+| C# | 5.3% |
+| Dart | 4.8% |
+| CSS | 3.8% |
+| Kotlin | 3.0% |
 | PowerShell | 0.3% |
 | C | 0.1% |
-| Inno Setup | 0.1% |
-| Batchfile | 0.1% |
 | Swift | 0.1% |
 | Rich Text Format | 0.1% |
 | MATLAB | 0.1% |
 | Makefile | 0.1% |
-| VBScript | 0.0% |
+| Batchfile | 0.1% |
+| Inno Setup | 0.0% |
 | Objective-C | 0.0% |
 | C++ | 0.0% |
+| VBScript | 0.0% |
 | Java | 0.0% |
 | Shell | 0.0% |
 
@@ -143,7 +143,7 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 | [alurakut](https://github.com/rodolfoplondero/alurakut) | 0 |
 | [calculo-energia-incidente](https://github.com/rodolfoplondero/calculo-energia-incidente) | 0 |
 | [cleanr](https://github.com/rodolfoplondero/cleanr) | 0 |
-| [curso-kotlin-udemy](https://github.com/rodolfoplondero/curso-kotlin-udemy) | 0 |
+| [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 0 |
 
 <sub>Participação normalizada por repositório, então cada projeto conta igual — contagem por bytes deixaria notebooks e HTML gerado dominarem o resultado.</sub>
 

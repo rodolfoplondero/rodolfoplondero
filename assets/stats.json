@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-14T21:45:26Z",
+  "generated_at": "2026-12-21T12:24:17Z",
   "profile": {
     "name": "Rodolfo Londero",
     "login": "rodolfoplondero",
-    "public_repos": 30,
+    "public_repos": 31,
     "followers": 24,
     "stars": 3,
-    "own_repos": 23
+    "own_repos": 24
   },
   "languages": [
     {
       "name": "Python",
-      "share": 0.32532770488298135
+      "share": 0.30906131963883227
     },
     {
       "name": "Jupyter Notebook",
-      "share": 0.1441495888738974
+      "share": 0.13694210943020252
     },
     {
       "name": "JavaScript",
-      "share": 0.11245900466045149
+      "share": 0.13653090910905946
     },
     {
       "name": "Rust",
-      "share": 0.10063487129679964
+      "share": 0.09725415925686884
     },
     {
       "name": "HTML",
-      "share": 0.08201799967404846
+      "share": 0.07791709969034603
     },
     {
       "name": "TypeScript",
-      "share": 0.06569839918301175
+      "share": 0.06396389631635939
     },
     {
       "name": "C#",
-      "share": 0.05700951657036838
+      "share": 0.05338561418716366
     },
     {
       "name": "Dart",
-      "share": 0.05095986741399749
-    },
-    {
-      "name": "Kotlin",
-      "share": 0.031080600501570535
+      "share": 0.048411874043297616
     },
     {
       "name": "CSS",
-      "share": 0.01959738652644687
+      "share": 0.03790392028594902
+    },
+    {
+      "name": "Kotlin",
+      "share": 0.029526570476492008
     },
     {
       "name": "PowerShell",
-      "share": 0.003407873205520101
+      "share": 0.0033085894833291907
     },
     {
       "name": "C",
-      "share": 0.001309453031125415
-    },
-    {
-      "name": "Inno Setup",
-      "share": 0.0012573722944343975
-    },
-    {
-      "name": "Batchfile",
-      "share": 0.0012135109517990071
+      "share": 0.0012439803795691443
     },
     {
       "name": "Swift",
-      "share": 0.001162429362275139
+      "share": 0.001104307894161382
     },
     {
       "name": "Rich Text Format",
-      "share": 0.0007574554729028492
+      "share": 0.0007195826992577068
     },
     {
       "name": "MATLAB",
-      "share": 0.000755436506684332
+      "share": 0.0007176646813501155
     },
     {
       "name": "Makefile",
-      "share": 0.0007484202187529147
+      "share": 0.000710999207815269
     },
     {
-      "name": "VBScript",
-      "share": 0.00018058904094561147
+      "name": "Batchfile",
+      "share": 0.0005712819677194799
+    },
+    {
+      "name": "Inno Setup",
+      "share": 0.00040854937552268274
     },
     {
       "name": "Objective-C",
-      "share": 0.00010933741526350316
+      "share": 0.00010387054450032801
     },
     {
       "name": "C++",
-      "share": 0.00010009367487974407
+      "share": 9.508899113575686e-05
+    },
+    {
+      "name": "VBScript",
+      "share": 5.86775613166806e-05
     },
     {
       "name": "Java",
-      "share": 5.359735218871168e-05
+      "share": 5.091748457927609e-05
     },
     {
       "name": "Shell",
-      "share": 9.491889654884383e-06
+      "share": 9.017295172140164e-06
     }
   ],
   "repositories": [
@@ -118,7 +118,7 @@
       "url": "https://github.com/rodolfoplondero/rodolfoplondero",
       "description": "",
       "stars": 1,
-      "pushed_at": "2026-12-07T16:26:44Z",
+      "pushed_at": "2026-12-14T21:45:27Z",
       "languages": {
         "Python": 15716
       }
@@ -171,13 +171,24 @@
       "url": "https://github.com/rodolfoplondero/cleanr",
       "description": "Rust CLI and desktop GUI tool to inspect, audit, and reclaim disk space from dev tool caches and temp folders",
       "stars": 0,
-      "pushed_at": "2026-12-09T15:29:06Z",
+      "pushed_at": "2026-12-14T23:46:48Z",
       "languages": {
-        "Rust": 118478,
+        "Rust": 358445,
         "Inno Setup": 2980,
         "Batchfile": 2205,
         "PowerShell": 647,
         "VBScript": 428
+      }
+    },
+    {
+      "name": "clone-tabnews-ia",
+      "url": "https://github.com/rodolfoplondero/clone-tabnews-ia",
+      "description": "Implementação do https://tabnews.com.br usando agents de IA",
+      "stars": 0,
+      "pushed_at": "2026-12-16T12:57:48Z",
+      "languages": {
+        "JavaScript": 3822,
+        "CSS": 2400
       }
     },
     {
@@ -316,12 +327,12 @@
       "url": "https://github.com/rodolfoplondero/vscode-open-with-external",
       "description": "",
       "stars": 0,
-      "pushed_at": "2026-11-26T20:18:36Z",
+      "pushed_at": "2026-12-18T04:35:58Z",
       "languages": {
-        "JavaScript": 52518,
-        "TypeScript": 28676,
+        "JavaScript": 62259,
+        "TypeScript": 38661,
         "C#": 7499,
-        "PowerShell": 1460
+        "PowerShell": 2329
       }
     }
   ]
