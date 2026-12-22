@@ -1,7 +1,7 @@
 <h1 align="center">Rodolfo Londero</h1>
 
 <p align="center">
-  <b>Engenheiro de RPA Sênior</b> &nbsp;·&nbsp; Especialista UiPath &nbsp;·&nbsp; Líder Técnico<br>
+  <b>Engenheiro de RPA Sênior</b> &nbsp;·&nbsp; Especialista UiPath<br>
   Engenheiro Eletricista (M.Sc.) construindo automação corporativa
 </p>
 
@@ -21,14 +21,15 @@
 
 ## Sobre
 
-Desenho, desenvolvo e lidero automações corporativas de ponta a ponta — da arquitetura e code review até a governança em produção. Meu trabalho gira em torno do UiPath REFramework estendido com componentes customizados em C#, VB.NET e Python, para que processos críticos dependam de APIs em vez de interações frágeis com a interface.
+Projeto e desenvolvo automações corporativas de ponta a ponta, da arquitetura ao suporte em produção. Meu trabalho gira em torno do UiPath REFramework estendido com componentes customizados em C#, VB.NET e Python, para que processos críticos dependam de APIs em vez de interações frágeis com a interface.
 
 Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso que aqui você encontra trabalhos de sistemas de potência e computação científica lado a lado com os repositórios de RPA. Os dois lados se alimentam: os hábitos de engenharia moldam como construo automação, e a automação torna o trabalho de engenharia reproduzível.
 
 - 🤖 RPA corporativo com UiPath REFramework, attended e unattended
 - 🔗 Integrações com SAP, SharePoint, Microsoft 365 e APIs REST
 - ⚡ Sistemas de potência e computação científica com OpenDSS, MATLAB, Ansys e Python
-- 🧠 Levando IA para dentro dos fluxos de automação
+- 🧠 Automação agêntica com UiPath Agent Builder e Document Understanding
+- 🛠️ Ferramentas para desenvolvedores em Rust, TypeScript e Python
 - 📍 Alegrete, Rio Grande do Sul, Brasil
 
 ## Tecnologias
@@ -40,6 +41,10 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 ![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Orchestrator](https://img.shields.io/badge/Orchestrator-FA4616?style=flat&logo=uipath&logoColor=white)
+![Document Understanding](https://img.shields.io/badge/Document%20Understanding-FA4616?style=flat&logo=uipath&logoColor=white)
+![Agent Builder](https://img.shields.io/badge/Agent%20Builder-FA4616?style=flat&logo=uipath&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat)
 
 **Integrações & DevOps**
 
@@ -49,6 +54,16 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Desenvolvimento de Software**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Desenvolvimento assistido por IA**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
 
 **Engenharia & Computação Científica**
 
@@ -63,10 +78,15 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 
 ## Projetos em destaque
 
+**Ferramentas para desenvolvedores**
+
+- **[Open With External Application](https://github.com/rodolfoplondero/vscode-open-with-external)** — Extensão do VS Code para Windows que abre arquivos em qualquer aplicativo instalado. Publicada no [Marketplace](https://marketplace.visualstudio.com/items?itemName=rodolfoplondero.open-with-external) e no [Open VSX](https://open-vsx.org/extension/rodolfoplondero/open-with-external).
+- **[cleanr](https://github.com/rodolfoplondero/cleanr)** — CLI e app desktop em Rust que libera espaço em disco ocupado por caches de desenvolvimento e audita pacotes NuGet em relação aos `project.json` do UiPath.
+- **[images-organizer](https://github.com/rodolfoplondero/images-organizer)** — App desktop em Python que ordena fotos de eventos por reconhecimento facial, pose e semelhança de imagem.
+
 **Automação & RPA**
 
 - **[ConvertDateTime](https://github.com/rodolfoplondero/ConvertDateTime)** — Automação UiPath que converte valores de data/hora entre formatos de entrada e saída arbitrários. Licença MIT.
-- **[uipath-examples](https://github.com/rodolfoplondero/uipath-examples)** — Coletânea de exemplos de workflows UiPath mantida como referência de trabalho.
 
 **Engenharia Elétrica**
 
@@ -76,7 +96,7 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 
 ## Open Source
 
-- **[py_dss_interface](https://github.com/PauloRadatz/py_dss_interface)** — contribuindo com a interface Python para o OpenDSS, usada em estudos de sistemas de distribuição de energia.
+- **[py_dss_interface](https://github.com/PauloRadatz/py_dss_interface)** — contribuidor (2021–2022, mais de 100 commits) da interface Python para o OpenDSS, usada em estudos de sistemas de distribuição de energia.
 
 ## Certificação
 
@@ -108,42 +128,26 @@ Minha formação é em Engenharia Elétrica (mestrado pela UFSM), e é por isso 
 
 | Linguagem | Participação |
 | --- | ---: |
-| Python | 30.9% |
-| Jupyter Notebook | 13.7% |
-| JavaScript | 13.7% |
-| Rust | 9.7% |
-| HTML | 7.8% |
-| TypeScript | 6.4% |
-| C# | 5.3% |
-| Dart | 4.8% |
-| CSS | 3.8% |
-| Kotlin | 3.0% |
-| PowerShell | 0.3% |
-| C | 0.1% |
-| Swift | 0.1% |
-| Rich Text Format | 0.1% |
-| MATLAB | 0.1% |
-| Makefile | 0.1% |
-| Batchfile | 0.1% |
-| Inno Setup | 0.0% |
-| Objective-C | 0.0% |
-| C++ | 0.0% |
-| VBScript | 0.0% |
-| Java | 0.0% |
-| Shell | 0.0% |
+| Python | 34.2% |
+| Jupyter Notebook | 13.0% |
+| JavaScript | 13.0% |
+| Rust | 9.3% |
+| HTML | 7.4% |
+| TypeScript | 6.1% |
+| C# | 5.1% |
+| Dart | 4.6% |
+| CSS | 3.6% |
+| Kotlin | 2.8% |
 
-**Repositórios com mais estrelas**
+**Atualizados recentemente**
 
-| Repositório | Estrelas |
+| Repositório | Último push |
 | --- | ---: |
-| [opendss-codes](https://github.com/rodolfoplondero/opendss-codes) | 2 |
-| [rodolfoplondero](https://github.com/rodolfoplondero/rodolfoplondero) | 1 |
-| [algoritmos-ordenacao](https://github.com/rodolfoplondero/algoritmos-ordenacao) | 0 |
-| [alura-flutter-task-app](https://github.com/rodolfoplondero/alura-flutter-task-app) | 0 |
-| [alurakut](https://github.com/rodolfoplondero/alurakut) | 0 |
-| [calculo-energia-incidente](https://github.com/rodolfoplondero/calculo-energia-incidente) | 0 |
-| [cleanr](https://github.com/rodolfoplondero/cleanr) | 0 |
-| [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 0 |
+| [images-organizer](https://github.com/rodolfoplondero/images-organizer) | 2026-12-22 |
+| [vscode-open-with-external](https://github.com/rodolfoplondero/vscode-open-with-external) | 2026-12-18 |
+| [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 2026-12-16 |
+| [cleanr](https://github.com/rodolfoplondero/cleanr) | 2026-12-14 |
+| [get-folder-size](https://github.com/rodolfoplondero/get-folder-size) | 2026-12-09 |
 
 <sub>Participação normalizada por repositório, então cada projeto conta igual — contagem por bytes deixaria notebooks e HTML gerado dominarem o resultado.</sub>
 

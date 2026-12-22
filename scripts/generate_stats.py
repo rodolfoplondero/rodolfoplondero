@@ -292,6 +292,9 @@ def render_languages(data: dict, theme: dict, top: int = 6) -> str:
 START = "<!-- stats:start -->"
 END = "<!-- stats:end -->"
 
+# Languages below this share are left out of the README table.
+MIN_LANGUAGE_SHARE = 0.01
+
 
 def render_details(data: dict, portuguese: bool) -> str:
     """Build the collapsible block the READMEs keep between the markers.
@@ -302,13 +305,20 @@ def render_details(data: dict, portuguese: bool) -> str:
     """
     languages = sorted(data["languages"].items(), key=lambda kv: kv[1], reverse=True)
     total = sum(count for _, count in languages) or 1
-    repositories = data.get("repositories", [])[:8]
+    shown = [(n, c) for n, c in languages if c / total >= MIN_LANGUAGE_SHARE]
+    # The profile repository is left out: the weekly bot commit would keep it
+    # permanently at the top of a list sorted by last push.
+    repositories = sorted(
+        (r for r in data.get("repositories", []) if r["name"] != data.get("login")),
+        key=lambda r: r.get("pushed_at") or "",
+        reverse=True,
+    )[:5]
 
     if portuguese:
         summary = "Detalhamento completo"
         lang_head, share_head = "Linguagem", "Participação"
-        repo_head, star_head = "Repositório", "Estrelas"
-        repos_title = "Repositórios com mais estrelas"
+        repo_head, date_head = "Repositório", "Último push"
+        repos_title = "Atualizados recentemente"
         note = (
             "Participação normalizada por repositório, então cada projeto conta igual — "
             "contagem por bytes deixaria notebooks e HTML gerado dominarem o resultado."
@@ -316,8 +326,8 @@ def render_details(data: dict, portuguese: bool) -> str:
     else:
         summary = "Full breakdown"
         lang_head, share_head = "Language", "Share"
-        repo_head, star_head = "Repository", "Stars"
-        repos_title = "Most starred repositories"
+        repo_head, date_head = "Repository", "Last push"
+        repos_title = "Recently updated"
         note = (
             "Share is normalised per repository so every project counts equally — "
             "counting bytes would let notebooks and generated HTML dominate."
@@ -326,13 +336,13 @@ def render_details(data: dict, portuguese: bool) -> str:
     lines = [START, "", "<details>", f"<summary>{summary}</summary>", ""]
     lines.append(f"| {lang_head} | {share_head} |")
     lines.append("| --- | ---: |")
-    for name, count in languages:
+    for name, count in shown:
         lines.append(f"| {name} | {100 * count / total:.1f}% |")
 
     if repositories:
-        lines += ["", f"**{repos_title}**", "", f"| {repo_head} | {star_head} |", "| --- | ---: |"]
+        lines += ["", f"**{repos_title}**", "", f"| {repo_head} | {date_head} |", "| --- | ---: |"]
         for repo in repositories:
-            lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']} |")
+            lines.append(f"| [{repo['name']}]({repo['url']}) | {(repo.get('pushed_at') or '')[:10]} |")
 
     lines += ["", f"<sub>{note}</sub>", "", "</details>", "", END]
     return "\n".join(lines)
