@@ -1,7 +1,7 @@
 <h1 align="center">Rodolfo Londero</h1>
 
 <p align="center">
-  <b>Senior RPA Engineer</b> &nbsp;·&nbsp; UiPath Specialist &nbsp;·&nbsp; Technical Lead<br>
+  <b>Senior RPA Engineer</b> &nbsp;·&nbsp; UiPath Specialist<br>
   Electrical Engineer (M.Sc.) building enterprise automation
 </p>
 
@@ -21,14 +21,15 @@
 
 ## About
 
-I design, develop and lead end-to-end enterprise automation — from architecture and code review to production governance. My work centres on UiPath REFramework extended with custom components in C#, VB.NET and Python, so critical processes depend on APIs rather than fragile UI interactions.
+I design and build end-to-end enterprise automation, from architecture to production support. My work centres on UiPath REFramework extended with custom components in C#, VB.NET and Python, so critical processes depend on APIs rather than fragile UI interactions.
 
 My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll find power-systems and scientific-computing work sitting next to the RPA repositories here. Both sides feed each other: the engineering habits shape how I build automation, and automation makes the engineering work reproducible.
 
 - 🤖 Enterprise RPA with UiPath REFramework, attended and unattended
 - 🔗 Integrations with SAP, SharePoint, Microsoft 365 and REST APIs
 - ⚡ Power systems and scientific computing with OpenDSS, MATLAB, Ansys and Python
-- 🧠 Bringing AI into automation workflows
+- 🧠 Agentic automation with UiPath Agent Builder and Document Understanding
+- 🛠️ Developer tools in Rust, TypeScript and Python
 - 📍 Alegrete, Rio Grande do Sul, Brazil
 
 ## Tech Stack
@@ -40,6 +41,10 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 ![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Orchestrator](https://img.shields.io/badge/Orchestrator-FA4616?style=flat&logo=uipath&logoColor=white)
+![Document Understanding](https://img.shields.io/badge/Document%20Understanding-FA4616?style=flat&logo=uipath&logoColor=white)
+![Agent Builder](https://img.shields.io/badge/Agent%20Builder-FA4616?style=flat&logo=uipath&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat)
 
 **Integrations & DevOps**
 
@@ -49,6 +54,16 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Software Development**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**AI-Assisted Development**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
 
 **Engineering & Scientific Computing**
 
@@ -63,10 +78,15 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 
 ## Featured Projects
 
+**Developer Tools**
+
+- **[Open With External Application](https://github.com/rodolfoplondero/vscode-open-with-external)** — VS Code extension for Windows that opens files in any installed application. Published on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=rodolfoplondero.open-with-external) and [Open VSX](https://open-vsx.org/extension/rodolfoplondero/open-with-external).
+- **[cleanr](https://github.com/rodolfoplondero/cleanr)** — Rust CLI and desktop app that reclaims disk space from developer caches, and audits NuGet packages against UiPath `project.json` files.
+- **[images-organizer](https://github.com/rodolfoplondero/images-organizer)** — Python desktop app that orders event photos using face recognition, pose and image similarity.
+
 **Automation & RPA**
 
 - **[ConvertDateTime](https://github.com/rodolfoplondero/ConvertDateTime)** — UiPath automation that converts date/time values between arbitrary input and output formats. MIT licensed.
-- **[uipath-examples](https://github.com/rodolfoplondero/uipath-examples)** — Collection of UiPath workflow examples kept as a working reference.
 
 **Electrical Engineering**
 
@@ -76,7 +96,7 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 
 ## Open Source
 
-- **[py_dss_interface](https://github.com/PauloRadatz/py_dss_interface)** — contributing to the Python interface for OpenDSS, used for power distribution system studies.
+- **[py_dss_interface](https://github.com/PauloRadatz/py_dss_interface)** — contributor (2021–2022, 100+ commits) to the Python interface for OpenDSS, used for power distribution system studies.
 
 ## Certification
 
@@ -118,32 +138,16 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 | Dart | 4.8% |
 | CSS | 3.8% |
 | Kotlin | 3.0% |
-| PowerShell | 0.3% |
-| C | 0.1% |
-| Swift | 0.1% |
-| Rich Text Format | 0.1% |
-| MATLAB | 0.1% |
-| Makefile | 0.1% |
-| Batchfile | 0.1% |
-| Inno Setup | 0.0% |
-| Objective-C | 0.0% |
-| C++ | 0.0% |
-| VBScript | 0.0% |
-| Java | 0.0% |
-| Shell | 0.0% |
 
-**Most starred repositories**
+**Recently updated**
 
-| Repository | Stars |
+| Repository | Last push |
 | --- | ---: |
-| [opendss-codes](https://github.com/rodolfoplondero/opendss-codes) | 2 |
-| [rodolfoplondero](https://github.com/rodolfoplondero/rodolfoplondero) | 1 |
-| [algoritmos-ordenacao](https://github.com/rodolfoplondero/algoritmos-ordenacao) | 0 |
-| [alura-flutter-task-app](https://github.com/rodolfoplondero/alura-flutter-task-app) | 0 |
-| [alurakut](https://github.com/rodolfoplondero/alurakut) | 0 |
-| [calculo-energia-incidente](https://github.com/rodolfoplondero/calculo-energia-incidente) | 0 |
-| [cleanr](https://github.com/rodolfoplondero/cleanr) | 0 |
-| [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 0 |
+| [vscode-open-with-external](https://github.com/rodolfoplondero/vscode-open-with-external) | 2026-12-18 |
+| [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 2026-12-16 |
+| [cleanr](https://github.com/rodolfoplondero/cleanr) | 2026-12-14 |
+| [get-folder-size](https://github.com/rodolfoplondero/get-folder-size) | 2026-12-09 |
+| [rodolfoplondero.github.io](https://github.com/rodolfoplondero/rodolfoplondero.github.io) | 2026-08-05 |
 
 <sub>Share is normalised per repository so every project counts equally — counting bytes would let notebooks and generated HTML dominate.</sub>
 
