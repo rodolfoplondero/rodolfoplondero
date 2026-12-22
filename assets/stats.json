@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-21T12:24:17Z",
+  "generated_at": "2026-12-22T21:33:50Z",
   "profile": {
     "name": "Rodolfo Londero",
     "login": "rodolfoplondero",
-    "public_repos": 31,
+    "public_repos": 32,
     "followers": 24,
     "stars": 3,
-    "own_repos": 24
+    "own_repos": 25
   },
   "languages": [
     {
       "name": "Python",
-      "share": 0.30906131963883227
+      "share": 0.3415824710799254
     },
     {
       "name": "Jupyter Notebook",
-      "share": 0.13694210943020252
+      "share": 0.13042105660019288
     },
     {
       "name": "JavaScript",
-      "share": 0.13653090910905946
+      "share": 0.13002943724672328
     },
     {
       "name": "Rust",
-      "share": 0.09725415925686884
+      "share": 0.09262300881606557
     },
     {
       "name": "HTML",
-      "share": 0.07791709969034603
+      "share": 0.07420676160985337
     },
     {
       "name": "TypeScript",
-      "share": 0.06396389631635939
+      "share": 0.06091799649177085
     },
     {
       "name": "C#",
-      "share": 0.05338561418716366
+      "share": 0.050843442083013
     },
     {
       "name": "Dart",
-      "share": 0.048411874043297616
+      "share": 0.04610654670790249
     },
     {
       "name": "CSS",
-      "share": 0.03790392028594902
+      "share": 0.03609897170090383
     },
     {
       "name": "Kotlin",
-      "share": 0.029526570476492008
+      "share": 0.02812054331094477
     },
     {
       "name": "PowerShell",
-      "share": 0.0033085894833291907
+      "share": 0.0031510376031706577
     },
     {
       "name": "C",
-      "share": 0.0012439803795691443
+      "share": 0.0011847432186372804
     },
     {
       "name": "Swift",
-      "share": 0.001104307894161382
-    },
-    {
-      "name": "Rich Text Format",
-      "share": 0.0007195826992577068
-    },
-    {
-      "name": "MATLAB",
-      "share": 0.0007176646813501155
-    },
-    {
-      "name": "Makefile",
-      "share": 0.000710999207815269
+      "share": 0.001051721803963221
     },
     {
       "name": "Batchfile",
-      "share": 0.0005712819677194799
+      "share": 0.0009247685453620063
+    },
+    {
+      "name": "Rich Text Format",
+      "share": 0.0006853168564359113
+    },
+    {
+      "name": "MATLAB",
+      "share": 0.0006834901727143957
+    },
+    {
+      "name": "Makefile",
+      "share": 0.0006771421026812085
     },
     {
       "name": "Inno Setup",
-      "share": 0.00040854937552268274
+      "share": 0.00038909464335493593
     },
     {
       "name": "Objective-C",
-      "share": 0.00010387054450032801
+      "share": 9.892432809555049e-05
     },
     {
       "name": "C++",
-      "share": 9.508899113575686e-05
+      "share": 9.056094393881605e-05
     },
     {
       "name": "VBScript",
-      "share": 5.86775613166806e-05
+      "share": 5.5883391730172e-05
     },
     {
       "name": "Java",
-      "share": 5.091748457927609e-05
+      "share": 4.8492842456453423e-05
     },
     {
       "name": "Shell",
-      "share": 9.017295172140164e-06
+      "share": 8.587900163943013e-06
     }
   ],
   "repositories": [
@@ -118,7 +118,7 @@
       "url": "https://github.com/rodolfoplondero/rodolfoplondero",
       "description": "",
       "stars": 1,
-      "pushed_at": "2026-12-14T21:45:27Z",
+      "pushed_at": "2026-12-22T21:33:32Z",
       "languages": {
         "Python": 15716
       }
@@ -225,6 +225,17 @@
       "languages": {
         "Rust": 37621,
         "PowerShell": 1476
+      }
+    },
+    {
+      "name": "images-organizer",
+      "url": "https://github.com/rodolfoplondero/images-organizer",
+      "description": "",
+      "stars": 0,
+      "pushed_at": "2026-12-22T14:27:40Z",
+      "languages": {
+        "Python": 101006,
+        "Batchfile": 814
       }
     },
     {

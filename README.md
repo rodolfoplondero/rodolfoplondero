@@ -128,26 +128,26 @@ My background is in Electrical Engineering (M.Sc., UFSM), which is why you'll fi
 
 | Language | Share |
 | --- | ---: |
-| Python | 30.9% |
-| Jupyter Notebook | 13.7% |
-| JavaScript | 13.7% |
-| Rust | 9.7% |
-| HTML | 7.8% |
-| TypeScript | 6.4% |
-| C# | 5.3% |
-| Dart | 4.8% |
-| CSS | 3.8% |
-| Kotlin | 3.0% |
+| Python | 34.2% |
+| Jupyter Notebook | 13.0% |
+| JavaScript | 13.0% |
+| Rust | 9.3% |
+| HTML | 7.4% |
+| TypeScript | 6.1% |
+| C# | 5.1% |
+| Dart | 4.6% |
+| CSS | 3.6% |
+| Kotlin | 2.8% |
 
 **Recently updated**
 
 | Repository | Last push |
 | --- | ---: |
+| [images-organizer](https://github.com/rodolfoplondero/images-organizer) | 2026-12-22 |
 | [vscode-open-with-external](https://github.com/rodolfoplondero/vscode-open-with-external) | 2026-12-18 |
 | [clone-tabnews-ia](https://github.com/rodolfoplondero/clone-tabnews-ia) | 2026-12-16 |
 | [cleanr](https://github.com/rodolfoplondero/cleanr) | 2026-12-14 |
 | [get-folder-size](https://github.com/rodolfoplondero/get-folder-size) | 2026-12-09 |
-| [rodolfoplondero.github.io](https://github.com/rodolfoplondero/rodolfoplondero.github.io) | 2026-08-05 |
 
 <sub>Share is normalised per repository so every project counts equally — counting bytes would let notebooks and generated HTML dominate.</sub>
 
